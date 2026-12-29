@@ -1,0 +1,11 @@
+# Leftover empty stub (no package.json / build step)
+package-lock.json
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
